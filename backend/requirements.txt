@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+tensorflow
+numpy
+pandas
+opencv-python
+pillow
+scikit-learn
+matplotlib
+seaborn
+shap
+tqdm
+kaggle
