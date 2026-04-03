@@ -25,18 +25,14 @@ Go beyond the number. Understand the **Why** behind every prediction:
 
 ## 📸 Screenshots & Demo
 
-> [!TIP]
-> **Insert your dashboard screenshots here!** I recommend adding images for:
-> 1. Main Overview (with the prediction card and stats strip).
-> 2. Grad-CAM Heatmap overlay in action.
-> 3. Training Data distribution & Model Architecture views.
-
 ### 📍 Main Dashboard
-![Main Dashboard Placeholder](docs/screenshots/dashboard_main.png)
+<img width="1865" height="907" alt="image" src="https://github.com/user-attachments/assets/02b922c1-fb3b-47df-818c-83bfe1f0216f" />
 *Modern SaaS-style interface with real-time stats and multi-modal forecasting.*
 
 ### 📍 Explainability Suite
-![XAI Suit Placeholder](docs/screenshots/xai_gradcam.png)
+<img width="1387" height="810" alt="image" src="https://github.com/user-attachments/assets/887a1316-be75-4e65-a8e4-5161fc420b3a" />
+<img width="1392" height="804" alt="image" src="https://github.com/user-attachments/assets/e6e89ec4-f6f6-4dd7-b6ea-bc4baa8ad0d7" />
+
 *Detailed Grad-CAM heatmap analysis and regional contribution breakdown.*
 
 ---
@@ -116,4 +112,4 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 This project is licensed under the **MIT License**.
 
 ---
-**Developed by [Sameer Senapati](https://github.com/your-username)** 🚀
+**Developed by [Sameer Senapati](https://github.com/SameerSenapati17)** 🚀
