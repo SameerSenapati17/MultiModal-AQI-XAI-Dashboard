@@ -1,4 +1,4 @@
-# 🌍 MultiModal AQI: Advanced XAI Dashboard
+# 🌍 AeroSense AI — Multimodal AQI Prediction & Explainability Platform
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
@@ -12,7 +12,7 @@
 
 ## ⚡ Core Vision
 
-**MultiModal AQI** is not just a predictor; it's an interpreter. By fusing high-resolution environmental imagery (CNN) with 24-hour pollutant telemetry (LSTM), it provides a holistic view of urban air quality.
+**AeroSense AI** is an explainable multimodal AQI prediction platform. By fusing high-resolution environmental imagery (CNN) with 24-hour pollutant telemetry (LSTM), it provides a holistic view of urban air quality.
 
 ### 🔍 Research-Grade Explainability (XAI)
 Go beyond the number. Understand the **Why** behind every prediction:

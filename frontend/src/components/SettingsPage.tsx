@@ -56,7 +56,7 @@ export const SettingsPage = () => {
     <div className="space-y-6">
       <div className="space-y-2">
         <h2 className="text-3xl font-bold text-white tracking-tight">Settings</h2>
-        <p className="text-slate-400">Configure your AQI Prediction Studio preferences</p>
+        <p className="text-slate-400">Configure your AeroSense AI preferences</p>
       </div>
 
       <div className="flex gap-6">

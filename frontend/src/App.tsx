@@ -192,7 +192,7 @@ function App() {
             {currentView === 'overview' && (
               <>
                 <div className="space-y-2">
-                  <h2 className="text-3xl font-bold text-white tracking-tight">AQI Prediction Studio</h2>
+                  <h2 className="text-3xl font-bold text-white tracking-tight">AeroSense AI</h2>
                   <p className="text-slate-400">Upload environmental imagery to generate multi-modal particulate forecasts.</p>
                 </div>
 
